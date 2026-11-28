@@ -35,6 +35,8 @@ if input_buffer_jump
 if key_jump2
 	input_buffer_jump = 8
 
+invince = false
+
 if (room == titlescreen) || (room == gameover) || (room == levelselect)
 {
 	if audio_is_playing(walksnd)

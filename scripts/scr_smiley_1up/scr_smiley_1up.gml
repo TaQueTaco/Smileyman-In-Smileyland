@@ -1,4 +1,6 @@
 function scr_smiley_1up(){
+	invince = true
+	
 	if audio_is_playing(slidesnd)
 	{
 		audio_stop_sound(slidesnd)
